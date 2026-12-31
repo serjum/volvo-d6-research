@@ -1,0 +1,3 @@
+source_type,peak_dpf_temperature_c_approx,modeled_soot_decline_g_approx,hot_sample_count_ge_550c,strict_complete_episode_qualified,ecu_regeneration_flag_confirmed
+diagnostic_csv,675,15.4,574,false,false
+collector,649,16.3,17,false,false

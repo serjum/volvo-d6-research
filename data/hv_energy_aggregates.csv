@@ -1,0 +1,3 @@
+observation_type,ambient_temperature_min_c_approx,ambient_temperature_max_c_approx,distance_km_approx,net_terminal_energy_kwh_approx,duration_min_approx,observed_stationary_duration_min_approx,stationary_net_terminal_energy_kwh_approx,typical_sampled_stationary_power_kw_approx,integration_time_coverage_pct_approx
+cool_electric_dominant_reference,2,11,22.9,5.9,,,,,
+stop_heavy_urban_reference,11,12,3.44,2.30,28,15.9,0.77,2.6,97.6
