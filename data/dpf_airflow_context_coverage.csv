@@ -1,0 +1,4 @@
+max_context_span_s,post_hot_warm_maf_anchor_count,reference_warm_maf_anchor_count,post_hot_warm_maf_median_g_per_s,reference_warm_maf_median_g_per_s,post_hot_complete_strict_context_count,reference_complete_strict_context_count,shared_context_bin_count
+5,17,105,33.94,44.72,0,1,0
+10,31,185,33.94,44.72,2,16,0
+15,31,185,33.94,44.72,7,42,1
