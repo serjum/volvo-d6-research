@@ -1,0 +1,4 @@
+selected_context,max_pre_off_coolant_age_s,sampled_restart_count,eligible_coolant_count,coolant_below_60c_count,coolant_60_to_below_80c_count,coolant_at_least_80c_count,median_eligible_coolant_c
+post_hot_more_intermittent,5,18,4,0,1,3,
+post_hot_more_intermittent,10,18,10,0,1,9,
+post_hot_more_intermittent,15,18,18,0,2,16,87
