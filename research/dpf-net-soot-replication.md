@@ -1,0 +1,13 @@
+# Replication of a low net modeled soot accumulation observation
+
+Two distinct long Collector exports from the same research vehicle contain low positive net changes in displayed modeled DPF soot. This retrospective comparison uses only accepted physical samples with same-source receipt-time reconciliation and archive CRC validation. The exports were selected because they contained substantial observed combustion-engine distance and small positive net soot changes; this is a descriptive, selected comparison, not an unbiased estimate of typical driving.
+
+For each nested source with a nondecreasing paired combustion-distance counter, pair soot observations with the nearest accepted combustion-distance observation within 45 seconds. Include only sources with positive relative paired distance. Sum first-to-last soot changes and distances within these sources, without bridging recording gaps. Across the two selected exports, eight source intervals contributed 247 displayed ICE km and +2.12 g net modeled soot, or 0.86 g/100 ICE km. The two export-level within-source rates round to approximately 0.8–0.9 g/100 ICE km. These sources are not eight independent journeys. One export overlaps the previously published predominantly diesel-running observation; do not add its published distance to this pool.
+
+The observed DPF temperatures in both exports stayed below 350 °C, but the sampling gaps were too large to establish continuous non-regeneration coverage. The displayed soot estimate is not measured physical particulate mass or gross soot production.
+
+As a separate operating-context check, accept individual EGR-command readings only when accepted RPM and coolant observations in the same source lie within five seconds, RPM is at least 500 and coolant is at least 80 °C. Both exports had warm EGR-command medians of approximately 19–20%. Restricting RPM further to 1400–2100 did not materially change these medians. Requiring fresh engine-load readings of 20–70% leaves only four EGR-command observations across both exports. The EGR-command field is not a measured recirculated-exhaust fraction. The data do not establish a matched load/temperature cohort, EGR causation, a mode-specific advantage, or a fuel-grade effect.
+
+Actual drive mode was not independently logged. The two selected exports do not establish typical soot accumulation across this vehicle's operating conditions, a diagnostic threshold, or a service recommendation.
+
+The [aggregate CSV](../data/dpf_net_soot_replication.csv) intentionally contains no per-export identity, collection dates, routes, absolute counters or raw evidence.
