@@ -1,0 +1,2 @@
+selection,max_rpm_gap_s,nested_interval_count,distinct_archive_contents,relative_displayed_distance_km_approx,hv_energy_out_kwh_approx,hv_energy_in_kwh_approx,net_hv_discharge_kwh_approx,net_kwh_per_100_displayed_km_approx,summed_raw_soc_decline_pp,full_charge_capacity_established
+electric_dominant_sampled_intervals,20,5,4,15,6.02,0.93,5.10,34,59.49,false
