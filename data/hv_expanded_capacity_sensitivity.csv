@@ -1,0 +1,5 @@
+min_power_time_coverage,interval_count,distinct_archives,aggregate_odometer_km,net_discharge_kwh,internal_soc_decline_points,scaled_display_window_kwh
+0.85,73,56,233,74.085,855.652,6.494
+0.90,65,51,212,66.993,771.914,6.509
+0.95,49,42,161,52.961,588.056,6.755
+0.98,28,26,95,33.150,363.448,6.841
